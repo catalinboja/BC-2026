@@ -1,0 +1,9 @@
+
+ Raport consum
+ Medie A:10.0
+ Medie B:10.0
+ Zile cu consum sub prag
+ Ziua: 1
+ Ziua: 5
+ Ziua: 8
+ Ziua: 9
